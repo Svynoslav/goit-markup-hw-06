@@ -38,7 +38,6 @@
     display: flex;
     gap: 40px;
     align-items: center;
-    margin-right: 130px;
   }
 
   .nav-link {
@@ -114,9 +113,12 @@
     display: flex;
     gap: 40px;
     align-items: center;
+    flex-direction: row;
   }
 
   .address-link {
     font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
   }
 }

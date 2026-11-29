@@ -135,6 +135,10 @@
     flex-direction: row;
     gap: 24px;
   }
+
+  .footer-email-field {
+    width: 264px;
+  }
 }
 
 @media screen and (min-width: 1158px) {
@@ -160,9 +164,5 @@
 
   .footer-subscribe-btn {
     margin: unset;
-  }
-
-  .footer-email-field {
-    width: 264px;
   }
 }

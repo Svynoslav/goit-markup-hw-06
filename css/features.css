@@ -35,7 +35,8 @@
   }
 
   .features-card {
-    max-width: 356px;
+    width: calc((100% - 24px) / 2);
+    max-width: unset;
   }
 
   .features-title {

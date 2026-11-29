@@ -18,7 +18,10 @@
 }
 
 .mob-menu-wrap {
+  height: 100%;
   padding: 72px 24px 40px 16px;
+  display: flex;
+  flex-direction: column;
 }
 
 .menu-close-btn {
@@ -46,7 +49,7 @@
   display: flex;
   flex-direction: column;
   gap: 40px;
-  margin-bottom: 168px;
+  margin-bottom: auto;
 }
 
 .mob-navigation-link {
