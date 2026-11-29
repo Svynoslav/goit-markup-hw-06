@@ -17,6 +17,10 @@
   pointer-events: auto;
 }
 
+address {
+  font-style: normal;
+}
+
 .mob-menu-wrap {
   height: 100%;
   padding: 72px 24px 40px 16px;
