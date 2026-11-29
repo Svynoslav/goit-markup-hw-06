@@ -24,11 +24,6 @@ button {
   display: block;
 }
 
-/* 
-ul {
-  list-style-type: none;
-} */
-
 img {
   display: block;
   max-width: 100%;
@@ -87,14 +82,14 @@ body {
 }
 
 .section {
-  padding: 120px 0 120px 0;
+  padding: 96px 0;
 }
 
 .container {
-  max-width: 1158px;
+  margin: 0 auto;
+  max-width: 320px;
   padding-left: 15px;
   padding-right: 15px;
-  margin: 0 auto;
 }
 
 .logo {
@@ -133,5 +128,20 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  /* position: relative; */
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .section {
+    padding: 120px 0;
+  }
+
+  .container {
+    max-width: 1158px;
+  }
 }

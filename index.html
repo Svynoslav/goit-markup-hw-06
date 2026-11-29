@@ -26,6 +26,9 @@
         <a href="./index.html" class="logo logo-header"
           ><span class="logo-blue">WEB</span>STUDIO</a
         >
+        <svg class="header-burger" width="24" height="24">
+          <use href="./images/icons.svg#burger-menu"></use>
+        </svg>
         <nav>
           <ul class="nav-container">
             <li><a href="#features" class="nav-link active">Features</a></li>
@@ -68,9 +71,8 @@
                   <use href="./images/icons.svg#antena" />
                 </svg>
               </div>
-
-              <h3 class="default-title">Strategy</h3>
-              <p>
+              <h3 class="default-title features-title">Strategy</h3>
+              <p class="features-text">
                 Our goal is to identify the business problem to walk away with
                 the perfect and creative solution.
               </p>
@@ -82,8 +84,8 @@
                 </svg>
               </div>
 
-              <h3 class="default-title">Punctuality</h3>
-              <p>
+              <h3 class="default-title features-title">Punctuality</h3>
+              <p class="features-text">
                 Bring the key message to the brand's audience for the best price
                 within the shortest possible time.
               </p>
@@ -95,8 +97,8 @@
                 </svg>
               </div>
 
-              <h3 class="default-title">Diligence</h3>
-              <p>
+              <h3 class="default-title features-title">Diligence</h3>
+              <p class="features-text">
                 Research and confirm brands with the strongest digital growth
                 opportunities and minimize risk.
               </p>
@@ -107,8 +109,8 @@
                   <use href="./images/icons.svg#astronaut" />
                 </svg>
               </div>
-              <h3 class="default-title">Technologies</h3>
-              <p>
+              <h3 class="default-title features-title">Technologies</h3>
+              <p class="features-text">
                 Design practice focused on digital experiences. We bring forth a
                 deep passion for problem-solving.
               </p>
@@ -125,6 +127,7 @@
               <img
                 class="team-img"
                 src="./images/team-1.jpg"
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
                 alt="Mark Guerrero"
                 width="264"
               />
@@ -167,6 +170,7 @@
               <img
                 class="team-img"
                 src="./images/team-2.jpg"
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
                 alt="Tom Ford"
                 width="264"
               />
@@ -209,6 +213,7 @@
               <img
                 class="team-img"
                 src="./images/team-3.jpg"
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
                 alt="Camila Garcia"
                 width="264"
               />
@@ -251,6 +256,7 @@
               <img
                 class="team-img"
                 src="./images/team-4.jpg"
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
                 alt="Daniel Wilson"
                 width="264"
               />
@@ -302,6 +308,10 @@
                 <img
                   class="portfolio-img"
                   src="./images/portfolio-1.jpg"
+                  srcset="
+                    ./images/portfolio-1.jpg    1x,
+                    ./images/portfolio-1@2x.jpg 2x
+                  "
                   alt="Creative app design"
                   width="360"
                 />
@@ -321,6 +331,10 @@
                 <img
                   class="portfolio-img"
                   src="./images/portfolio-2.jpg"
+                  srcset="
+                    ./images/portfolio-2.jpg    1x,
+                    ./images/portfolio-2@2x.jpg 2x
+                  "
                   alt="A person paying with their smartphone"
                   width="360"
                 />
@@ -340,6 +354,10 @@
                 <img
                   class="portfolio-img"
                   src="./images/portfolio-3.jpg"
+                  srcset="
+                    ./images/portfolio-3.jpg    1x,
+                    ./images/portfolio-3@2x.jpg 2x
+                  "
                   alt="A laptop and a smartphone with meditation app booted up"
                   width="360"
                 />
@@ -359,6 +377,10 @@
                 <img
                   class="portfolio-img"
                   src="./images/portfolio-4.jpg"
+                  srcset="
+                    ./images/portfolio-4.jpg    1x,
+                    ./images/portfolio-4@2x.jpg 2x
+                  "
                   alt="A person driving a car"
                   width="360"
                 />
@@ -378,6 +400,10 @@
                 <img
                   class="portfolio-img"
                   src="./images/portfolio-5.jpg"
+                  srcset="
+                    ./images/portfolio-5.jpg    1x,
+                    ./images/portfolio-5@2x.jpg 2x
+                  "
                   alt="Smartphone with cold-coloured illustrations"
                   width="360"
                 />
@@ -397,6 +423,10 @@
                 <img
                   class="portfolio-img"
                   src="./images/portfolio-6.jpg"
+                  srcset="
+                    ./images/portfolio-6.jpg    1x,
+                    ./images/portfolio-6@2x.jpg 2x
+                  "
                   alt="A happy woman holding a smartphone"
                   width="360"
                 />
@@ -479,7 +509,64 @@
       </div>
     </footer>
 
-    <div id="modal" class="backdrop is-open">
+    <div id="mobile-menu" class="mob-menu">
+      <button type="button" class="menu-close-btn">
+        <svg width="8" height="8" class="mob-close-icon">
+          <use href="./images/icons.svg#cross"></use>
+        </svg>
+      </button>
+      <ul class="mob-navigation-menu">
+        <li>
+          <a href="./index.html" class="mob-navigation-link cur-page">Studio</a>
+        </li>
+        <li><a href="" class="mob-navigation-link">Portfolio</a></li>
+        <li><a href="" class="mob-navigation-link">Contacts</a></li>
+      </ul>
+      <ul class="mob-contacts-list">
+        <li>
+          <a href="tel:+110001111111" class="mob-contacts-link curlink"
+            >+11 (000) 111-11-11</a
+          >
+        </li>
+        <li>
+          <a href="mailto:info@devstudio.com" class="mob-contacts-link"
+            >info@devstudio.com</a
+          >
+        </li>
+      </ul>
+      <ul class="mob-socials-list">
+        <li class="mob-socials-list-item">
+          <a href="" class="mob-icon-link">
+            <svg class="mob-icon" width="24" height="24">
+              <use href="./images/icons.svg#instagram"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="mob-socials-list-item">
+          <a href="" class="mob-icon-link">
+            <svg class="mob-icon" width="24" height="24">
+              <use href="./images/icons.svg#twitter"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="mob-socials-list-item">
+          <a href="" class="mob-icon-link">
+            <svg class="mob-icon" width="24" height="24">
+              <use href="./images/icons.svg#facebook"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="mob-socials-list-item">
+          <a href="" class="mob-icon-link">
+            <svg class="mob-icon" width="24" height="24">
+              <use href="./images/icons.svg#linkedin"></use>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div id="modal" class="backdrop">
       <div class="modal">
         <button class="modal-close-btn" type="button" aria-label="Close">
           <svg class="modal-close-icon" width="8" height="8">
