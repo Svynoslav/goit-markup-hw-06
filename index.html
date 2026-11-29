@@ -26,9 +26,11 @@
         <a href="./index.html" class="logo logo-header"
           ><span class="logo-blue">WEB</span>STUDIO</a
         >
-        <svg class="header-burger" width="24" height="24">
-          <use href="./images/icons.svg#burger-menu"></use>
-        </svg>
+        <button class="header-burger-btn" type="button">
+          <svg class="header-burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#burger-menu"></use>
+          </svg>
+        </button>
         <nav>
           <ul class="nav-container">
             <li><a href="#features" class="nav-link active">Features</a></li>
@@ -510,60 +512,64 @@
     </footer>
 
     <div id="mobile-menu" class="mob-menu">
-      <button type="button" class="menu-close-btn">
-        <svg width="8" height="8" class="mob-close-icon">
-          <use href="./images/icons.svg#cross"></use>
-        </svg>
-      </button>
-      <ul class="mob-navigation-menu">
-        <li>
-          <a href="./index.html" class="mob-navigation-link cur-page">Studio</a>
-        </li>
-        <li><a href="" class="mob-navigation-link">Portfolio</a></li>
-        <li><a href="" class="mob-navigation-link">Contacts</a></li>
-      </ul>
-      <ul class="mob-contacts-list">
-        <li>
-          <a href="tel:+110001111111" class="mob-contacts-link curlink"
-            >+11 (000) 111-11-11</a
-          >
-        </li>
-        <li>
-          <a href="mailto:info@devstudio.com" class="mob-contacts-link"
-            >info@devstudio.com</a
-          >
-        </li>
-      </ul>
-      <ul class="mob-socials-list">
-        <li class="mob-socials-list-item">
-          <a href="" class="mob-icon-link">
-            <svg class="mob-icon" width="24" height="24">
-              <use href="./images/icons.svg#instagram"></use>
-            </svg>
-          </a>
-        </li>
-        <li class="mob-socials-list-item">
-          <a href="" class="mob-icon-link">
-            <svg class="mob-icon" width="24" height="24">
-              <use href="./images/icons.svg#twitter"></use>
-            </svg>
-          </a>
-        </li>
-        <li class="mob-socials-list-item">
-          <a href="" class="mob-icon-link">
-            <svg class="mob-icon" width="24" height="24">
-              <use href="./images/icons.svg#facebook"></use>
-            </svg>
-          </a>
-        </li>
-        <li class="mob-socials-list-item">
-          <a href="" class="mob-icon-link">
-            <svg class="mob-icon" width="24" height="24">
-              <use href="./images/icons.svg#linkedin"></use>
-            </svg>
-          </a>
-        </li>
-      </ul>
+      <div class="mob-menu-wrap">
+        <button type="button" class="menu-close-btn">
+          <svg width="8" height="8" class="mob-close-icon">
+            <use href="./images/icons.svg#cross"></use>
+          </svg>
+        </button>
+        <ul class="mob-navigation-menu">
+          <li>
+            <a href="./index.html" class="mob-navigation-link cur-page"
+              >Studio</a
+            >
+          </li>
+          <li><a href="" class="mob-navigation-link">Portfolio</a></li>
+          <li><a href="" class="mob-navigation-link">Contacts</a></li>
+        </ul>
+        <ul class="mob-contacts-list">
+          <li>
+            <a href="tel:+110001111111" class="mob-contacts-link curlink"
+              >+11 (000) 111-11-11</a
+            >
+          </li>
+          <li>
+            <a href="mailto:info@devstudio.com" class="mob-contacts-link"
+              >info@devstudio.com</a
+            >
+          </li>
+        </ul>
+        <address class="mob-socials-list">
+          <li class="mob-socials-list-item">
+            <a href="" class="mob-icon-link">
+              <svg class="mob-icon" width="24" height="24">
+                <use href="./images/icons.svg#instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mob-socials-list-item">
+            <a href="" class="mob-icon-link">
+              <svg class="mob-icon" width="24" height="24">
+                <use href="./images/icons.svg#twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mob-socials-list-item">
+            <a href="" class="mob-icon-link">
+              <svg class="mob-icon" width="24" height="24">
+                <use href="./images/icons.svg#facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mob-socials-list-item">
+            <a href="" class="mob-icon-link">
+              <svg class="mob-icon" width="24" height="24">
+                <use href="./images/icons.svg#linkedin"></use>
+              </svg>
+            </a>
+          </li>
+        </address>
+      </div>
     </div>
 
     <div id="modal" class="backdrop">

@@ -8,6 +8,10 @@
   gap: 72px;
 }
 
+.features-card {
+  width: 100%;
+}
+
 .features-title {
   font-size: 36px;
   font-weight: 700;
@@ -47,6 +51,15 @@
 
   .features-card {
     width: 264px;
+  }
+
+  .features-title {
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  .features-text {
+    font-weight: 400;
   }
 
   .features-icon-wrap {

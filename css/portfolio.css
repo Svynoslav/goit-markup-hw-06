@@ -63,6 +63,10 @@
     justify-content: center;
     gap: 72px 24px;
   }
+
+  .portfolio-card {
+    max-width: calc((100% - 24px) / 2);
+  }
 }
 
 @media screen and (min-width: 1158px) {

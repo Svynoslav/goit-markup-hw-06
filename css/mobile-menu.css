@@ -6,10 +6,19 @@
   top: 0;
   left: 0;
   z-index: 999;
-  padding: 72px 24px 40px 16px;
   visibility: hidden;
   pointer-events: none;
   opacity: 0;
+}
+
+.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.mob-menu-wrap {
+  padding: 72px 24px 40px 16px;
 }
 
 .menu-close-btn {
@@ -94,4 +103,10 @@
 
 .mob-icon {
   color: #f4f4fd;
+}
+
+@media screen and (min-width: 768px) {
+  .mob-menu {
+    display: none;
+  }
 }

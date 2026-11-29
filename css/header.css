@@ -6,7 +6,6 @@
 .logo-header {
   padding: 16px 0;
   color: #2e2f42;
-  margin-right: 150px;
 }
 
 .nav-container {
@@ -17,12 +16,16 @@
   display: none;
 }
 
-.header-burger {
+.header-burger-btn {
+  margin-left: auto;
+}
+
+.header-burger-icon {
   fill: #2e2f42;
 }
 
 @media screen and (min-width: 768px) {
-  .header-burger {
+  .header-burger-btn {
     display: none;
   }
 
@@ -76,12 +79,16 @@
   }
 
   .address-container {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
   }
 
   .address-link {
     transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
     font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
   }
 
   .address-link:hover,

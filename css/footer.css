@@ -1,6 +1,6 @@
 .footer {
   background-color: #2e2f42;
-  padding: 100px 0px;
+  padding: 96px 0px;
   color: #f4f4fd;
 }
 
@@ -60,7 +60,7 @@
   background: none;
   border: 1px solid #fff;
   border-radius: 4px;
-  width: 264px;
+  width: 288px;
   height: 40px;
   font-size: 12px;
   line-height: 1.16667;
@@ -119,6 +119,10 @@
     width: 264px;
   }
 
+  .footer-text {
+    width: 100%;
+  }
+
   .footer-socials-title {
     text-align: left;
   }
@@ -134,6 +138,10 @@
 }
 
 @media screen and (min-width: 1158px) {
+  .footer {
+    padding: 100px 0;
+  }
+
   .footer-container {
     gap: 0;
   }
@@ -152,5 +160,9 @@
 
   .footer-subscribe-btn {
     margin: unset;
+  }
+
+  .footer-email-field {
+    width: 264px;
   }
 }
